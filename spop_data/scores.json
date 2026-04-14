@@ -1,0 +1,16 @@
+[
+  {
+    "task_id": "T001",
+    "condition": "A",
+    "test_input": "write an email to my manager",
+    "timestamp": "2026-04-10T00:24:59.094313",
+    "scores": {
+      "accuracy": 4,
+      "relevance": 3,
+      "format": 2,
+      "actionability": 1,
+      "tone": 1
+    },
+    "notes": "This is too brief"
+  }
+]

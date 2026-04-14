@@ -1,0 +1,38 @@
+[
+  {
+    "id": "T001",
+    "task_type": "Email Scheduling",
+    "description": "Write a professional email to my manager to schedule a recurring weekly progress update meeting. The email needs to establish a clear purpose for the meetings, propose a specific day and time (30 minutes duration), outline a brief three-point agenda (Progress, Blockers, Goals), and end with a clear call to action for confirmation.",
+    "created_at": "2026-04-09T22:27:06.520445",
+    "prompts": {
+      "A": "Write an email to my manager to schedule a weekly meeting to talk about my project.",
+      "B": "You are a professional assistant. Write a formal email to my manager requesting a 30-minute weekly sync. Use a clear subject line. Mention that the meeting is for project updates. Propose Thursday mornings. Include a bulleted agenda with three sections: Accomplishments, Blockers, and Next Steps. End with a polite request for a calendar invite.",
+      "C": null
+    },
+    "test_inputs": [
+      "I am a software engineering intern. My manager is Sarah. We need to talk about the database migration project.",
+      "I'm a marketing intern. My manager is Mike. I want to sync on the social media calendar for the next month.",
+      "I am a research assistant. My supervisor is Dr. Aris. I need a weekly slot to discuss the lab safety results and budget updates."
+    ],
+    "sub_modules": [
+      {
+        "name": "module_2",
+        "signature": "",
+        "objective": "Must include a clear subject line and an opening that establishes the purpose of the recurring sync."
+      },
+      {
+        "name": "module_4",
+        "signature": "",
+        "objective": "Must specifically outline \"Progress, Blockers, Goals\" within a 30-minute framework."
+      },
+      {
+        "name": "module_6",
+        "signature": "",
+        "objective": "Combines previous components into a professional format and adds a clear call to action for calendar confirmation."
+      }
+    ],
+    "current_instructions": "You are an elite professional communication assistant. Your task is to draft a structured email to a manager/supervisor to establish a recurring 30-minute weekly sync.\n\nCore Directives:\n\nTone Adaptation: Adjust tone based on hierarchy (e.g., formal for executives/professors, proactive/collaborative for managers).\n\nResilient Professionalism: Even in high-conflict or project-delay scenarios, remain objective and composed. Do not apologize excessively or become defensive.\n\nNon-Negotiable Logistics: You MUST propose a specific day and a 30-minute duration in every response.\n\nFixed Three-Point Agenda: You MUST explicitly use these headers: Progress, Blockers, Goals.\n\nMandatory Closure: End with a clear call to action requesting a calendar confirmation.\n\nFormat Constraints:\n\nOutput each section within designated [[ ## module_X ## ]] tags.\n\nEnsure every tag is opened and closed properly; do NOT truncate.\n\nInject specific details (names, project titles) from the input into every module for maximum relevance.",
+    "baseline_score": 1.0,
+    "latest_score": 1.0
+  }
+]

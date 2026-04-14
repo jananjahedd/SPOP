@@ -1,0 +1,16 @@
+[
+  {
+    "task_id": "T001",
+    "input": "I am a software engineering intern. My manager is Sarah. We need to talk about the database migration project.",
+    "output": "",
+    "score": 5,
+    "timestamp": "2026-04-09T22:31:36.427431"
+  },
+  {
+    "task_id": "T001",
+    "input": "I'm a marketing intern. My manager is Mike. I want to sync on the social media calendar for the next month.",
+    "output": "[[ ## module_2 ## ]]\nI am writing to request a weekly sync to discuss the upcoming social media calendar and ensure our content strategy aligns with the campaign goals for next month.\n\n[[ ## module_4 ## ]]\nI suggest a 30-minute meeting every Wednesday at 11:00 AM.\n\n[[ ## module_6 ## ]]\nThe agenda will include: 1. Review of next month's draft posts, 2. Coordination on graphic design assets, and 3. Discussion of performance metrics from last week.",
+    "score": 5,
+    "timestamp": "2026-04-09T22:32:50.761614"
+  }
+]

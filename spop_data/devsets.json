@@ -1,0 +1,13 @@
+{
+  "T001": [
+    {
+      "input": "I am a software engineering intern. My manager is Sarah. We need to talk about the database migration project."
+    },
+    {
+      "input": "I'm a marketing intern. My manager is Mike. I want to sync on the social media calendar for the next month."
+    },
+    {
+      "input": "I am a research assistant. My supervisor is Dr. Aris. I need a weekly slot to discuss the lab safety results and budget updates."
+    }
+  ]
+}
